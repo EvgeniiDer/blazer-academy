@@ -1,0 +1,45 @@
+@page "/groups"
+@using Academy.Data
+@rendermode InteractiveServer
+@using Academy.Components.Shared
+
+<h3>Groups</h3>
+
+<hr />
+<div style="margin-bottom: 15px;">
+    <form @onsubmit="PerformSearch" @onsubmit:preventDefault>
+        <input @bind="_searchTerm" placeholder="Search by group name..." />
+        <button type="submit">Найти</button>
+    </form>
+</div>
+
+@if (_groupList is null)
+{
+    <p><em>Loading...</em></p>
+}
+else
+{
+    <table border="1">
+        <thead>
+            <tr>
+                <th style="cursor: pointer;" @onclick='() => SortBy("name")'>
+                    Название группы
+                </th>
+                <th>Дата создания</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var group in _groupList)
+            {
+                <tr>
+                    <td>@group.Name</td>
+                    <td>@group.CreationDate.ToShortDateString()</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+    <hr />
+    <Pagination CurrentPage="_currentPage"
+            TotalPages="TotalPages"
+            OnPageChanged="HandlePageChanged" />
+}

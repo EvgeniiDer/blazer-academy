@@ -1,0 +1,13 @@
+<div>
+    <span>Page @CurrentPage of @TotalPages</span>
+
+    <button @onclick="OnPreviousClickAsync"
+            disabled="@(CurrentPage == 1)">
+        Back
+    </button>
+
+    <button @onclick="OnNextClickAsync"
+            disabled="@(CurrentPage >= TotalPages)">
+        Next
+    </button>
+</div>

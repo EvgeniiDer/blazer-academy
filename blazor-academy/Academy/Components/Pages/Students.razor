@@ -1,0 +1,51 @@
+@page "/student"
+@using Academy.Data
+@rendermode InteractiveServer
+@using Academy.Components.Shared
+
+<h3>Students</h3>
+<hr/>
+
+@* VVV 1. Применяем классы для панели управления и поля ввода VVV *@
+<div class="controls-panel">
+    <input @bind="SearchTerm"
+           @bind:event="oninput"
+           class="search-input"
+           placeholder="Search by first or last name..." />
+</div>
+
+@if(_studentList is null)
+{
+    <p><em>Loading...</em></p>
+}
+else
+{
+    @* VVV 2. Применяем класс к таблице и убираем border="1" VVV *@
+    <table class="styled-table">
+        <thead>
+            <tr>
+                <th style="cursor: pointer;" @onclick='() => SortBy("firstname")'>
+                    First Name
+                </th>
+                <th style="cursor: pointer;" @onclick='() => SortBy("lastname")'>
+                    Second Name
+                </th>
+                <th>Date of Enrollment</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var student in _studentList)
+            {
+                 <tr @key="student.Id"> 
+                    <td>@student.FirstName</td>
+                    <td>@student.LastName</td>
+                    <td>@student.EnrollmentDate.ToShortDateString()</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+    <hr />
+    <Pagination CurrentPage="_currentPage"
+                TotalPages="totalPages"
+                OnPageChanged="HandlePageChanged" />
+}

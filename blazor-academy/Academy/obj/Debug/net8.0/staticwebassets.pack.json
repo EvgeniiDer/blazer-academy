@@ -1,0 +1,33 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/evgenii/Project/blazor-academy/Academy/obj/Debug/net8.0/scopedcss/projectbundle/Academy.bundle.scp.css",
+      "PackagePath": "staticwebassets/Academy.a13qoh3o1p.bundle.scp.css"
+    },
+    {
+      "Id": "/Users/evgenii/Project/blazor-academy/Academy/wwwroot/app.css",
+      "PackagePath": "staticwebassets/app.css"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.Academy.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.Academy.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.Academy.props",
+      "PackagePath": "build\\Academy.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.Academy.props",
+      "PackagePath": "buildMultiTargeting\\Academy.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.Academy.props",
+      "PackagePath": "buildTransitive\\Academy.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

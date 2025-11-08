@@ -1,0 +1,331 @@
+{
+  "Version": 1,
+  "Hash": "LBNhetA3RL5Imb3WNVTOJt0XNaSkelhARCaAFP2ZbH4=",
+  "Source": "Academy",
+  "BasePath": "_content/Academy",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Academy/wwwroot",
+      "Source": "Academy",
+      "ContentRoot": "/Users/evgenii/Project/blazor-academy/Academy/wwwroot/",
+      "BasePath": "_content/Academy",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/Users/evgenii/Project/blazor-academy/Academy/obj/Debug/net8.0/scopedcss/bundle/Academy.styles.css",
+      "SourceId": "Academy",
+      "SourceType": "Computed",
+      "ContentRoot": "/Users/evgenii/Project/blazor-academy/Academy/obj/Debug/net8.0/scopedcss/bundle/",
+      "BasePath": "_content/Academy",
+      "RelativePath": "Academy#[.{fingerprint}]?.styles.css",
+      "AssetKind": "All",
+      "AssetMode": "CurrentProject",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "ScopedCss",
+      "AssetTraitValue": "ApplicationBundle",
+      "Fingerprint": "a13qoh3o1p",
+      "Integrity": "IkLZYuxbvWeRG3GQlvOEfDjY5oO7SgLjwufL6CVyWDQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/Users/evgenii/Project/blazor-academy/Academy/obj/Debug/net8.0/scopedcss/bundle/Academy.styles.css"
+    },
+    {
+      "Identity": "/Users/evgenii/Project/blazor-academy/Academy/obj/Debug/net8.0/scopedcss/projectbundle/Academy.bundle.scp.css",
+      "SourceId": "Academy",
+      "SourceType": "Computed",
+      "ContentRoot": "/Users/evgenii/Project/blazor-academy/Academy/obj/Debug/net8.0/scopedcss/projectbundle/",
+      "BasePath": "_content/Academy",
+      "RelativePath": "Academy#[.{fingerprint}]!.bundle.scp.css",
+      "AssetKind": "All",
+      "AssetMode": "Reference",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "ScopedCss",
+      "AssetTraitValue": "ProjectBundle",
+      "Fingerprint": "a13qoh3o1p",
+      "Integrity": "IkLZYuxbvWeRG3GQlvOEfDjY5oO7SgLjwufL6CVyWDQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/Users/evgenii/Project/blazor-academy/Academy/obj/Debug/net8.0/scopedcss/projectbundle/Academy.bundle.scp.css"
+    },
+    {
+      "Identity": "/Users/evgenii/Project/blazor-academy/Academy/wwwroot/app.css",
+      "SourceId": "Academy",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/evgenii/Project/blazor-academy/Academy/wwwroot/",
+      "BasePath": "_content/Academy",
+      "RelativePath": "app#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "4kywy7iv6g",
+      "Integrity": "9DR4jqepGIo9Cj7VCYKuZtZqXALX1jWq8UpnuF3uz30=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/app.css"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "Academy.a13qoh3o1p.bundle.scp.css",
+      "AssetFile": "/Users/evgenii/Project/blazor-academy/Academy/obj/Debug/net8.0/scopedcss/projectbundle/Academy.bundle.scp.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3354"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"IkLZYuxbvWeRG3GQlvOEfDjY5oO7SgLjwufL6CVyWDQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 13:20:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "a13qoh3o1p"
+        },
+        {
+          "Name": "label",
+          "Value": "Academy.bundle.scp.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-IkLZYuxbvWeRG3GQlvOEfDjY5oO7SgLjwufL6CVyWDQ="
+        }
+      ]
+    },
+    {
+      "Route": "Academy.a13qoh3o1p.styles.css",
+      "AssetFile": "/Users/evgenii/Project/blazor-academy/Academy/obj/Debug/net8.0/scopedcss/bundle/Academy.styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3354"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"IkLZYuxbvWeRG3GQlvOEfDjY5oO7SgLjwufL6CVyWDQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 13:20:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "a13qoh3o1p"
+        },
+        {
+          "Name": "label",
+          "Value": "Academy.styles.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-IkLZYuxbvWeRG3GQlvOEfDjY5oO7SgLjwufL6CVyWDQ="
+        }
+      ]
+    },
+    {
+      "Route": "Academy.bundle.scp.css",
+      "AssetFile": "/Users/evgenii/Project/blazor-academy/Academy/obj/Debug/net8.0/scopedcss/projectbundle/Academy.bundle.scp.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3354"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"IkLZYuxbvWeRG3GQlvOEfDjY5oO7SgLjwufL6CVyWDQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 13:20:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-IkLZYuxbvWeRG3GQlvOEfDjY5oO7SgLjwufL6CVyWDQ="
+        }
+      ]
+    },
+    {
+      "Route": "Academy.styles.css",
+      "AssetFile": "/Users/evgenii/Project/blazor-academy/Academy/obj/Debug/net8.0/scopedcss/bundle/Academy.styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3354"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"IkLZYuxbvWeRG3GQlvOEfDjY5oO7SgLjwufL6CVyWDQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 13:20:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-IkLZYuxbvWeRG3GQlvOEfDjY5oO7SgLjwufL6CVyWDQ="
+        }
+      ]
+    },
+    {
+      "Route": "app.4kywy7iv6g.css",
+      "AssetFile": "/Users/evgenii/Project/blazor-academy/Academy/wwwroot/app.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2463"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9DR4jqepGIo9Cj7VCYKuZtZqXALX1jWq8UpnuF3uz30=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 06 Nov 2025 11:48:04 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4kywy7iv6g"
+        },
+        {
+          "Name": "label",
+          "Value": "app.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-9DR4jqepGIo9Cj7VCYKuZtZqXALX1jWq8UpnuF3uz30="
+        }
+      ]
+    },
+    {
+      "Route": "app.css",
+      "AssetFile": "/Users/evgenii/Project/blazor-academy/Academy/wwwroot/app.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2463"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9DR4jqepGIo9Cj7VCYKuZtZqXALX1jWq8UpnuF3uz30=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 06 Nov 2025 11:48:04 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-9DR4jqepGIo9Cj7VCYKuZtZqXALX1jWq8UpnuF3uz30="
+        }
+      ]
+    }
+  ]
+}

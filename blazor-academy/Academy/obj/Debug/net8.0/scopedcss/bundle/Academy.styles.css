@@ -1,0 +1,94 @@
+/* _content/Academy/Components/Layout/MainLayout.razor.rz.scp.css */
+#blazor-error-ui[b-r9dnb8p6qz] {
+    color-scheme: light only;
+    background: lightyellow;
+    bottom: 0;
+    box-shadow: 0 -1px 2px rgba(0, 0, 0, 0.2);
+    box-sizing: border-box;
+    display: none;
+    left: 0;
+    padding: 0.6rem 1.25rem 0.7rem 1.25rem;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+    #blazor-error-ui .dismiss[b-r9dnb8p6qz] {
+        cursor: pointer;
+        position: absolute;
+        right: 0.75rem;
+        top: 0.5rem;
+    }
+/* _content/Academy/Components/Pages/Groups.razor.rz.scp.css */
+/* _content/Academy/Components/Pages/Students.razor.rz.scp.css */
+/* Academy/Components/Pages/Students.razor.css */
+
+/* --- Панель управления (поиск) --- */
+.controls-panel[b-ml932bypb3] {
+    margin-bottom: 20px;
+    display: flex; /* Располагаем элементы в ряд */
+    gap: 10px; /* Добавляем отступ между элементами */
+    align-items: center; /* Выравниваем по центру по вертикали */
+}
+
+/* Стилизуем поле для поиска */
+.search-input[b-ml932bypb3] {
+    padding: 8px 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px; /* Слегка скругляем углы */
+    width: 300px;
+    transition: border-color 0.3s, box-shadow 0.3s; /* Плавный переход для эффектов */
+}
+
+/* Эффект при наведении или фокусе на поле поиска */
+.search-input:focus[b-ml932bypb3] {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+    outline: none; /* Убираем стандартную рамку фокуса */
+}
+
+
+/* --- Таблица --- */
+.styled-table[b-ml932bypb3] {
+    border-collapse: collapse; /* Убираем двойные рамки между ячейками */
+    width: 100%; /* Таблица на всю ширину */
+    font-size: 18px;
+    text-align: left;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.15); /* Добавляем красивую тень */
+}
+
+/* Стили для заголовков таблицы */
+.styled-table thead tr[b-ml932bypb3] {
+    background-color: #009879; /* Фирменный зеленый цвет */
+    color: #ffffff;
+    text-align: left;
+}
+
+/* Стили для ячеек заголовков (th) и обычных ячеек (td) */
+.styled-table th[b-ml932bypb3],
+.styled-table td[b-ml932bypb3] {
+    padding: 12px 15px;
+}
+
+/* Стили для строк таблицы */
+.styled-table tbody tr[b-ml932bypb3] {
+    border-bottom: 1px solid #dddddd; /* Горизонтальные линии-разделители */
+}
+
+/* Убираем линию у последней строки */
+.styled-table tbody tr:last-of-type[b-ml932bypb3] {
+    border-bottom: 2px solid #009879;
+}
+
+/* Эффект "зебры" - чередование цветов строк для лучшей читаемости */
+.styled-table tbody tr:nth-of-type(even)[b-ml932bypb3] {
+    background-color: #f3f3f3;
+}
+
+/* Эффект при наведении курсора на строку */
+.styled-table tbody tr:hover[b-ml932bypb3] {
+    font-weight: bold;
+    color: #009879;
+    background-color: #f0fff0; /* Очень светло-зеленый фон */
+}

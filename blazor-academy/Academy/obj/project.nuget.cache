@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "FHTCkhgYtzI=",
+  "success": true,
+  "projectFilePath": "/Users/evgenii/Project/blazor-academy/Academy/Academy.csproj",
+  "expectedPackageFiles": [
+    "/Users/evgenii/.nuget/packages/bogus/35.6.5/bogus.35.6.5.nupkg.sha512",
+    "/Users/evgenii/.nuget/packages/microsoft.netcore.app.ref/8.0.13/microsoft.netcore.app.ref.8.0.13.nupkg.sha512",
+    "/Users/evgenii/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.13/microsoft.aspnetcore.app.ref.8.0.13.nupkg.sha512",
+    "/Users/evgenii/.nuget/packages/microsoft.netcore.app.host.osx-arm64/8.0.13/microsoft.netcore.app.host.osx-arm64.8.0.13.nupkg.sha512"
+  ],
+  "logs": []
+}
